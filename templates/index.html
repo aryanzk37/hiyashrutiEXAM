@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>All The Best, Hiyashruti! 💙</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💙</text></svg>">
+    <meta name="description" content="All the best wishes for Hiyashruti's exams - A magical romantic experience">
+    <meta name="theme-color" content="#0a1628">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-heart">💙</div>
+            <p class="preloader-text">Opening your surprise...</p>
+        </div>
+    </div>
+
+    <!-- Cinematic Background -->
+    <div class="cinematic-bg">
+        <div class="aurora"></div>
+        <div class="aurora-layer"></div>
+        <div class="stars-container" id="stars"></div>
+        <div class="particles" id="particles"></div>
+        <div class="cinematic-grain"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-content">
+            <a href="#" class="nav-brand" onclick="showPage('home'); return false;">H<span>♥</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a class="nav-link active" data-page="home">Home</a></li>
+                <li><a class="nav-link" data-page="letter">Love Letter</a></li>
+                <li><a class="nav-link" data-page="schedule">Schedule</a></li>
+                <li><a class="nav-link" data-page="tips">Study Tips</a></li>
+                <li><a class="nav-link" data-page="selfcare">Self Care</a></li>
+                <li><a class="nav-link" data-page="surprise">Surprise</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+
+        <!-- ═══════════════════════════════════════════════════════════════════
+             PAGE 1: HOME
+             ═══════════════════════════════════════════════════════════════════ -->
+        <div class="page active" id="page-home">
+            <div class="page-content">
+                <section class="hero" id="heroSection">
+                    <h1 class="hero-title">
+                        All The Best,<br>
+                        <span class="blue">Hiyashruti!</span> <span class="heart">💙</span>
+                    </h1>
+
+                    <!-- 3D Law Scale -->
+                    <div class="law-scale-container" id="lawScale" title="Click me 5 times!">
+                        <div class="scale-glow"></div>
+                        <svg class="law-scale-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <!-- Metallic blue gradient -->
+                                <linearGradient id="metalBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#93c5fd"/>
+                                    <stop offset="25%" style="stop-color:#60a5fa"/>
+                                    <stop offset="50%" style="stop-color:#bfdbfe"/>
+                                    <stop offset="75%" style="stop-color:#60a5fa"/>
+                                    <stop offset="100%" style="stop-color:#3b82f6"/>
+                                </linearGradient>
+                                <!-- Base gradient -->
+                                <linearGradient id="baseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#1e3a5f"/>
+                                    <stop offset="50%" style="stop-color:#0f2744"/>
+                                    <stop offset="100%" style="stop-color:#0a1628"/>
+                                </linearGradient>
+                                <!-- Shine -->
+                                <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:rgba(255,255,255,0)"/>
+                                    <stop offset="50%" style="stop-color:rgba(255,255,255,0.3)"/>
+                                    <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+                                </linearGradient>
+                                <!-- Shadow filter -->
+                                <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                                    <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e3a8a" flood-opacity="0.4"/>
+                                </filter>
+                                <!-- Glow filter -->
+                                <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                                    <feGaussianBlur stdDeviation="2" result="blur"/>
+                                    <feMerge>
+                                        <feMergeNode in="blur"/>
+                                        <feMergeNode in="SourceGraphic"/>
+                                    </feMerge>
+                                </filter>
+                                <!-- Reflection -->
+                                <linearGradient id="reflection" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:rgba(255,255,255,0.1)"/>
+                                    <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Base/Pedestal -->
+                            <g filter="url(#shadow)">
+                                <rect x="50" y="168" width="100" height="24" rx="6" fill="url(#baseGrad)" stroke="#60a5fa" stroke-width="1.5"/>
+                                <rect x="50" y="168" width="100" height="8" rx="3" fill="url(#reflection)"/>
+                                <rect x="55" y="172" width="90" height="2" fill="url(#shine)" opacity="0.5"/>
+                            </g>
+
+                            <!-- Main Pillar -->
+                            <g filter="url(#shadow)">
+                                <rect x="88" y="38" width="24" height="135" rx="4" fill="url(#metalBlue)"/>
+                                <rect x="88" y="38" width="24" height="10" fill="url(#reflection)"/>
+                                <rect x="90" y="45" width="2" height="120" fill="url(#shine)" opacity="0.4"/>
+                            </g>
+
+                            <!-- Top Ornament -->
+                            <g filter="url(#glow)">
+                                <circle cx="100" cy="38" r="18" fill="url(#metalBlue)" stroke="#bfdbfe" stroke-width="1"/>
+                                <circle cx="100" cy="38" r="12" fill="none" stroke="url(#shine)" stroke-width="1" opacity="0.6"/>
+                                <circle cx="100" cy="38" r="6" fill="#ef4444" opacity="0.9"/>
+                                <circle cx="97" cy="35" r="2" fill="#fff" opacity="0.5"/>
+                            </g>
+
+                            <!-- Crossbeam -->
+                            <g filter="url(#shadow)">
+                                <rect x="10" y="73" width="180" height="10" rx="5" fill="url(#metalBlue)"/>
+                                <rect x="10" y="73" width="180" height="4" fill="url(#reflection)"/>
+                                <rect x="12" y="75" width="176" height="2" fill="url(#shine)" opacity="0.4"/>
+                            </g>
+
+                            <!-- Decorative ends -->
+                            <circle cx="12" cy="78" r="5" fill="url(#metalBlue)" stroke="#bfdbfe" stroke-width="0.5"/>
+                            <circle cx="188" cy="78" r="5" fill="url(#metalBlue)" stroke="#bfdbfe" stroke-width="0.5"/>
+
+                            <!-- Left Chain -->
+                            <g>
+                                <line x1="35" y1="83" x2="35" y2="105" stroke="url(#metalBlue)" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="33" y1="105" x2="37" y2="105" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+
+                            <!-- Right Chain -->
+                            <g>
+                                <line x1="165" y1="83" x2="165" y2="105" stroke="url(#metalBlue)" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="163" y1="105" x2="167" y2="105" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+
+                            <!-- Left Pan -->
+                            <g filter="url(#shadow)">
+                                <ellipse cx="35" cy="135" rx="38" ry="10" fill="url(#baseGrad)" stroke="url(#metalBlue)" stroke-width="1.5"/>
+                                <ellipse cx="35" cy="130" rx="35" ry="8" fill="none" stroke="url(#shine)" stroke-width="1" opacity="0.3"/>
+                            </g>
+
+                            <!-- Right Pan -->
+                            <g filter="url(#shadow)">
+                                <ellipse cx="165" cy="135" rx="38" ry="10" fill="url(#baseGrad)" stroke="url(#metalBlue)" stroke-width="1.5"/>
+                                <ellipse cx="165" cy="130" rx="35" ry="8" fill="none" stroke="url(#shine)" stroke-width="1" opacity="0.3"/>
+                            </g>
+
+                            <!-- Balance indicator -->
+                            <circle cx="100" cy="68" r="4" fill="#bfdbfe" filter="url(#glow)"/>
+                            <line x1="95" y1="68" x2="105" y2="68" stroke="#60a5fa" stroke-width="1" opacity="0.5"/>
+                        </svg>
+                    </div>
+
+                    <!-- Countdown -->
+                    <div class="countdown-wrapper">
+                        <div id="countdownActive">
+                            <p class="countdown-status" id="countdownStatus">Your next exam is in...</p>
+                            <p class="countdown-exam-name" id="countdownExamName">English Literature</p>
+                            <div class="countdown-display">
+                                <div class="countdown-box">
+                                    <span class="countdown-number" id="days">00</span>
+                                    <span class="countdown-label">Days</span>
+                                </div>
+                                <div class="countdown-box">
+                                    <span class="countdown-number" id="hours">00</span>
+                                    <span class="countdown-label">Hours</span>
+                                </div>
+                                <div class="countdown-box">
+                                    <span class="countdown-number" id="minutes">00</span>
+                                    <span class="countdown-label">Minutes</span>
+                                </div>
+                                <div class="countdown-box">
+                                    <span class="countdown-number" id="seconds">00</span>
+                                    <span class="countdown-label">Seconds</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="celebration glass-card glass-card-glow" id="celebration">
+                            <h2 class="celebration-title">YOU DID IT<br>HIYASHRUTI! 🎉💙</h2>
+                            <p class="celebration-message">I'm so incredibly proud of you! You accomplished something amazing!</p>
+                        </div>
+                    </div>
+
+                    <div class="scroll-indicator">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                        </svg>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════════════
+             PAGE 2: LOVE LETTER
+             ═══════════════════════════════════════════════════════════════════ -->
+        <div class="page" id="page-letter">
+            <div class="page-content">
+                <h2 class="section-title">A Letter From My Heart</h2>
+                <p class="section-subtitle">Every word written with love for you</p>
+
+                <div class="love-letter-wrapper fade-in">
+                    <div class="candlelight"></div>
+                    <div class="glass-card glass-card-glow letter-card">
+                        <div class="letter-header">
+                            <span class="letter-icon">💙</span>
+                            <p class="letter-dear">My dearest Hiyashruti,</p>
+                        </div>
+                        <div class="letter-content" id="letterContent">
+                            <!-- Letter loaded dynamically -->
+                        </div>
+                        <p class="letter-signature">Forever yours,<br>With all my heart 💙</p>
+                    </div>
+                </div>
+
+                <!-- Luck Button -->
+                <div class="luck-section fade-in">
+                    <button class="luck-button" onclick="sendLuck()">
+                        Send me luck! 🍀
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════════════
+             PAGE 3: EXAM SCHEDULE
+             ═══════════════════════════════════════════════════════════════════ -->
+        <div class="page" id="page-schedule">
+            <div class="page-content">
+                <h2 class="section-title">Your Exam Journey</h2>
+                <p class="section-subtitle">Every step brings you closer to greatness</p>
+
+                <div class="timeline" id="timeline">
+                    <!-- Timeline items generated by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════════════
+             PAGE 4: STUDY TIPS
+             ═══════════════════════════════════════════════════════════════════ -->
+        <div class="page" id="page-tips">
+            <div class="page-content">
+                <h2 class="section-title">Smart Study Tips</h2>
+                <p class="section-subtitle">Techniques to help you excel 💡</p>
+
+                <div class="tips-grid">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">🍅</span>
+                                <h3 class="flip-title">Pomodoro Technique</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Study for 25 focused minutes, then take a 5-minute break. After 4 cycles, reward yourself with a longer 15-30 minute break. Your brain absorbs more when given rest!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">🎓</span>
+                                <h3 class="flip-title">Feynman Technique</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Pick a concept and explain it simply, as if teaching a 10-year-old. If you struggle to explain it clearly, you need to study that section more deeply!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">🧠</span>
+                                <h3 class="flip-title">Active Recall</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Test yourself on concepts instead of passively re-reading. Close your book and quiz yourself. This builds stronger memory pathways than passive review!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">📅</span>
+                                <h3 class="flip-title">Spaced Repetition</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Review notes at increasing intervals: 1 day, 3 days, 1 week, 2 weeks. This transforms short-term memory into long-term retention effortlessly!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">🗺️</span>
+                                <h3 class="flip-title">Mind Mapping</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Create visual diagrams connecting legal concepts. Start with a central topic and branch out to related cases, provisions, and principles. Your brain loves visual connections!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">📝</span>
+                                <h3 class="flip-title">Cornell Method</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Divide your page into three sections: narrow left column for keywords/questions, wider right for detailed notes, bottom box for a summary. Perfect for legal concepts!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">📖</span>
+                                <h3 class="flip-title">SQ3R Method</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Survey (glance headings and summary), Question (make "what" and "how" questions), Read (actively), Recite (explain in your words), Review (quick re-read later).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="flip-icon">⚖️</span>
+                                <h3 class="flip-title">Case Linking</h3>
+                                <p class="flip-hint">Hover to reveal</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p class="flip-description">Link every legal concept to a real case: Right to Life → Maneka Gandhi case, Natural Justice → Ridge v. Baldwin. Real examples create powerful memory hooks!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════════════
+             PAGE 5: SELF CARE
+             ═══════════════════════════════════════════════════════════════════ -->
+        <div class="page" id="page-selfcare">
+            <div class="page-content">
+                <h2 class="section-title">Take Care of Yourself</h2>
+                <p class="section-subtitle">You can't pour from an empty cup 💆‍♀️</p>
+
+                <div class="reminders-grid">
+                    <div class="reminder-card fade-in" style="animation-delay: 0.1s">
+                        <span class="reminder-icon">💧</span>
+                        <span class="reminder-text">Drink water every hour</span>
+                    </div>
+                    <div class="reminder-card fade-in" style="animation-delay: 0.2s">
+                        <span class="reminder-icon">😴</span>
+                        <span class="reminder-text">Sleep at least 7 hours before exam day</span>
+                    </div>
+                    <div class="reminder-card fade-in" style="animation-delay: 0.3s">
+                        <span class="reminder-icon">🍎</span>
+                        <span class="reminder-text">Eat properly, your brain needs fuel</span>
+                    </div>
+                    <div class="reminder-card fade-in" style="animation-delay: 0.4s">
+                        <span class="reminder-icon">🚶</span>
+                        <span class="reminder-text">Take short walks between study sessions</span>
+                    </div>
+                    <div class="reminder-card fade-in" style="animation-delay: 0.5s">
+                        <span class="reminder-icon">📵</span>
+                        <span class="reminder-text">Phone down, mind up. You've got this.</span>
+                    </div>
+                    <div class="reminder-card fade-in" style="animation-delay: 0.6s">
+                        <span class="reminder-icon">💙</span>
+                        <span class="reminder-text">Remember someone loves you very very much</span>
+                    </div>
+                </div>
+
+                <!-- Love Meter -->
+                <div class="glass-card glass-card-glow love-meter-section fade-in">
+                    <p class="love-meter-question">How much does he love you?</p>
+                    <div class="love-meter" id="loveMeter" onclick="fillLoveMeter()">
+                        <div class="love-meter-fill" id="meterFill"></div>
+                        <div class="love-meter-inner">
+                            <span class="meter-percentage" id="meterPercent">0%</span>
+                            <span class="meter-icon">💙</span>
+                        </div>
+                    </div>
+                    <p class="love-message-final" id="loveFinal">Infinitely and beyond 💙</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════════════
+             PAGE 6: SURPRISE
+             ═══════════════════════════════════════════════════════════════════ -->
+        <div class="page" id="page-surprise">
+            <div class="page-content">
+                <!-- Fireflies container -->
+                <div class="surprise-garden" id="fireflyContainer">
+                    <h2 class="section-title">A Special Place For You</h2>
+                    <p class="section-subtitle">Where dreams and love intertwine ✨</p>
+
+                    <!-- Poem -->
+                    <div class="surprise-poem glass-card glass-card-glow fade-in">
+                        <h3 class="poem-title">When I Think of You</h3>
+                        <div class="poem-content">
+                            <p>When I think of strength, I think of you —<br>
+                            The way you rise when life tries to break you.</p>
+                            <p>When I think of beauty, I think of your smile —<br>
+                            The one that lights up every moment and mile.</p>
+                            <p>When I think of wisdom, I hear your voice —<br>
+                            Speaking truths that make my heart rejoice.</p>
+                            <p>When I think of love, my darling, it's simple, you see —<br>
+                            It's just your name, and everything flows from that key.</p>
+                            <p>So go ahead, my brilliant star,<br>
+                            You're destined for incredibly far.<br>
+                            And wherever your path may lead,<br>
+                            I'll be there, planting roses at every stride. 💙</p>
+                        </div>
+                    </div>
+
+                    <!-- Daily Quote -->
+                    <div class="daily-quote glass-card fade-in">
+                        <p class="quote-text" id="dailyQuote">Loading today's inspiration...</p>
+                        <p style="color: var(--sky-light); margin-top: 1rem; font-style: italic;">— Someone who loves you 💙</p>
+                    </div>
+
+                    <!-- Bouquet Button -->
+                    <div class="fade-in">
+                        <button class="bouquet-btn" onclick="giveBouquet()">
+                            💐 Give Her Blue Roses 💐
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-hearts" id="footerHearts"></div>
+            <p class="footer-text">
+                Made with <span class="footer-heart">💙</span> by someone who loves you to the moon and back
+            </p>
+        </footer>
+    </div>
+
+    <!-- Popup Modal -->
+    <div class="popup-overlay" id="popup">
+        <div class="popup-content">
+            <span class="popup-icon">💙</span>
+            <h3 class="popup-title">Luck Sent!</h3>
+            <p class="popup-message">
+                All the luck in the universe is now on your side, my brilliant girl.
+                Now go be the amazing lawyer you were always meant to be! 🌟
+            </p>
+            <button class="popup-btn" onclick="closePopup()">Thank you! 💙</button>
+        </div>
+    </div>
+
+    <!-- Heart Explosion Container -->
+    <div class="heart-explosion" id="heartExplosion"></div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Love Explosion (Easter Egg) -->
+    <div id="loveExplosion" style="display:none; position:fixed; inset:0; display:none; align-items:center; justify-content:center; z-index:10000; pointer-events:none;">
+        <div class="love-word">I LOVE YOU</div>
+    </div>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" onclick="toggleMusic()">🔇</button>
+
+    <!-- Web Audio API for simple melody -->
+    <script>
+        // ═══════════════════════════════════════════════════════════════════════
+        // DATA
+        // ═══════════════════════════════════════════════════════════════════════
+        const exams = [
+            { name: "English Literature: Legal Writing, Legal Terms & Maxims", date: "2026-05-26T13:00:00", endTime: "2026-05-26T16:00:00", dateShort: "26 May", day: "Tuesday" },
+            { name: "Jurisprudence", date: "2026-06-04T13:00:00", endTime: "2026-06-04T16:00:00", dateShort: "04 Jun", day: "Thursday" },
+            { name: "Constitutional Law-II", date: "2026-06-08T13:00:00", endTime: "2026-06-08T16:00:00", dateShort: "08 Jun", day: "Monday" },
+            { name: "Comparative Constitution / Women & Criminal Law / Direct Tax", date: "2026-06-11T13:00:00", endTime: "2026-06-11T16:00:00", dateShort: "11 Jun", day: "Thursday" },
+            { name: "Management Accounting", date: "2026-06-16T13:00:00", endTime: "2026-06-16T16:00:00", dateShort: "16 Jun", day: "Tuesday" },
+            { name: "Political Science-IV / History-IV / Sociology-IV / Economics-IV", date: "2026-06-18T13:00:00", endTime: "2026-06-18T16:00:00", dateShort: "18 Jun", day: "Thursday" }
+        ];
+
+        const quotes = [
+            "Justice may be blind, but my love for you sees everything 💙",
+            "You don't just study law, you live it. That's what makes you extraordinary.",
+            "Behind every great lawyer is someone who believed in her first. That's me. 💙",
+            "The law is reason, free from passion. But you? You're allowed to have both. 💙",
+            "Cicero said: The glory of justice is the power of fair law. Your glory is proving everyone wrong. 💙",
+            "Marcus Aurelius said: Waste no more time. Be the brilliant lawyer you are. 💙",
+            "Lord Brougham said: Analyze your failures and turn them into stepping stones. You're doing that. 💙",
+            "Holmes said: The life of the law has not been logic; it has been experience. Yours has been dedication. 💙",
+            "Cardozo said: The law has always been on the side of the persistent. Persistent is your middle name. 💙",
+            "Every precedent you memorize is a brick in your dream house. Keep building. 💙",
+            "You're not just preparing for exams, you're preparing to change the world.",
+            "Some people read law. You, my love, are becoming law. There's a difference. 💙",
+            "Montesquieu said: There's no crueler tyranny than that perpetuated under the name of justice. I'd add: there's no fiercer defender than you. 💙",
+            "Every page is a stepping stone, every chapter a victory. You're winning!",
+            "The best lawyers aren't those who never fail, but those who never quit. You're both. 💙",
+            "When the going gets tough, remember: someone is cheering you on to greatness.",
+            "The scales of justice are perfectly balanced — just like your preparation. Trust yourself. 💙",
+            "Some people dream of changing the world. You've already started. One case at a time.",
+            "You didn't come this far to only come this far. The finish line is SO close!",
+            "Your dedication inspires me every single day. Now go inspire the world. 💙"
+        ];
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // NAVIGATION
+        // ═══════════════════════════════════════════════════════════════════════
+        let currentPage = 'home';
+
+        function showPage(pageId) {
+            // Update nav links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.toggle('active', link.dataset.page === pageId);
+            });
+
+            // Update pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+
+            const targetPage = document.getElementById('page-' + pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+                currentPage = pageId;
+
+                // Trigger scroll animations
+                setTimeout(() => {
+                    document.querySelectorAll('.fade-in').forEach(el => {
+                        el.classList.add('visible');
+                    });
+                }, 100);
+            }
+
+            // Close mobile menu
+            document.getElementById('navLinks').classList.remove('open');
+        }
+
+        // Nav link clicks
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                showPage(link.dataset.page);
+            });
+        });
+
+        // Mobile toggle
+        document.getElementById('navToggle').addEventListener('click', () => {
+            document.getElementById('navLinks').classList.toggle('open');
+        });
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // BACKGROUND EFFECTS
+        // ═══════════════════════════════════════════════════════════════════════
+        function createStars() {
+            const container = document.getElementById('stars');
+            const starCount = window.innerWidth < 768 ? 100 : 200;
+
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.className = `star twinkle-${(i % 3) + 1}`;
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+
+                const size = Math.random() * 2 + 1;
+                star.style.width = size + 'px';
+                star.style.height = size + 'px';
+                star.style.animationDelay = Math.random() * 5 + 's';
+
+                container.appendChild(star);
+            }
+        }
+
+        function createParticles() {
+            const container = document.getElementById('particles');
+
+            // Hearts
+            for (let i = 0; i < 10; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'particle particle-heart';
+                heart.textContent = '💙';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDelay = Math.random() * 12 + 's';
+                heart.style.animationDuration = (10 + Math.random() * 5) + 's';
+                heart.style.fontSize = (12 + Math.random() * 15) + 'px';
+                container.appendChild(heart);
+            }
+
+            // Stars
+            for (let i = 0; i < 15; i++) {
+                const star = document.createElement('div');
+                star.className = 'particle particle-star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.animationDelay = Math.random() * 20 + 's';
+                star.style.animationDuration = (15 + Math.random() * 10) + 's';
+                container.appendChild(star);
+            }
+
+            // Petals
+            for (let i = 0; i < 20; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'particle particle-petal';
+                petal.style.left = Math.random() * 100 + '%';
+                petal.style.animationDelay = Math.random() * 15 + 's';
+                petal.style.animationDuration = (12 + Math.random() * 6) + 's';
+                petal.style.opacity = 0.4 + Math.random() * 0.4;
+                petal.style.transform = `scale(${0.5 + Math.random()})`;
+                container.appendChild(petal);
+            }
+        }
+
+        function createFooterHearts() {
+            const container = document.getElementById('footerHearts');
+            for (let i = 0; i < 8; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'particle particle-heart';
+                heart.textContent = '💙';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.bottom = '0';
+                heart.style.animationDelay = Math.random() * 4 + 's';
+                heart.style.fontSize = (8 + Math.random() * 12) + 'px';
+                container.appendChild(heart);
+            }
+        }
+
+        // Parallax effect
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const stars = document.getElementById('stars');
+            if (stars) {
+                stars.style.transform = `translateY(${scrolled * 0.3}px)`;
+            }
+
+            // Navbar scroll effect
+            const navbar = document.getElementById('navbar');
+            if (navbar) {
+                navbar.classList.toggle('scrolled', scrolled > 50);
+            }
+        });
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // COUNTDOWN LOGIC
+        // ═══════════════════════════════════════════════════════════════════════
+        function updateCountdown() {
+            const now = new Date();
+            let completedIndex = -1;
+            let activeExam = false;
+            let allDone = false;
+
+            // Find current exam state
+            for (let i = 0; i < exams.length; i++) {
+                const examStart = new Date(exams[i].date);
+                const examEnd = new Date(exams[i].endTime);
+
+                if (now >= examEnd) {
+                    completedIndex = i;
+                    allDone = (i === exams.length - 1);
+                } else if (now >= examStart && now < examEnd) {
+                    completedIndex = i;
+                    activeExam = true;
+                    break;
+                } else {
+                    break;
+                }
+            }
+
+            const nextIndex = completedIndex + 1;
+
+            // All done celebration
+            if (allDone || (completedIndex === exams.length - 1 && now >= new Date(exams[exams.length - 1].endTime))) {
+                document.getElementById('countdownActive').style.display = 'none';
+                document.getElementById('celebration').classList.add('active');
+                triggerConfetti();
+            } else if (activeExam) {
+                // Currently in exam
+                const exam = exams[completedIndex];
+                document.getElementById('countdownStatus').textContent = "You're crushing it right now! 💙";
+                document.getElementById('countdownExamName').textContent = exam.name;
+                document.getElementById('countdownExamName').style.color = '#4ade80';
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+            } else if (nextIndex < exams.length) {
+                // Countdown to next exam
+                const nextExam = exams[nextIndex];
+                const examStart = new Date(nextExam.date);
+                const diff = examStart - now;
+
+                if (diff > 0) {
+                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                    document.getElementById('countdownActive').style.display = 'block';
+                    document.getElementById('celebration').classList.remove('active');
+                    document.getElementById('countdownStatus').textContent = "Your next exam is in...";
+                    document.getElementById('countdownExamName').textContent = nextExam.name;
+                    document.getElementById('countdownExamName').style.color = 'var(--sky-blue)';
+                    document.getElementById('days').textContent = String(days).padStart(2, '0');
+                    document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+                    document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+                    document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+                }
+            }
+
+            updateTimeline(completedIndex, now);
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // TIMELINE
+        // ═══════════════════════════════════════════════════════════════════════
+        function updateTimeline(completedIndex, now) {
+            const container = document.getElementById('timeline');
+
+            // Only rebuild if empty
+            if (container.children.length === 0) {
+                exams.forEach((exam, index) => {
+                    const div = document.createElement('div');
+                    div.className = 'timeline-item';
+                    div.innerHTML = `
+                        <span class="timeline-date">${exam.dateShort}</span>
+                        <span class="timeline-day">${exam.day}</span>
+                        <p class="timeline-subject">${exam.name}</p>
+                        <span class="timeline-status upcoming">⏳ Starting soon</span>
+                    `;
+                    div.dataset.index = index;
+                    container.appendChild(div);
+                });
+            }
+
+            // Update statuses
+            container.querySelectorAll('.timeline-item').forEach((item, index) => {
+                const exam = exams[index];
+                const examStart = new Date(exam.date);
+                const examEnd = new Date(exam.endTime);
+                const status = item.querySelector('.timeline-status');
+
+                item.className = 'timeline-item';
+
+                if (now >= examEnd) {
+                    item.classList.add('completed');
+                    status.className = 'timeline-status completed';
+                    status.innerHTML = '✅ Completed';
+                } else if (now >= examStart && now < examEnd) {
+                    item.classList.add('current');
+                    status.className = 'timeline-status current';
+                    status.innerHTML = '📝 In Progress';
+                } else {
+                    status.className = 'timeline-status upcoming';
+                    status.innerHTML = '⏳ Coming up';
+                }
+            });
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // CONFETTI
+        // ═══════════════════════════════════════════════════════════════════════
+        let confettiTriggered = false;
+
+        function triggerConfetti() {
+            if (confettiTriggered) return;
+            confettiTriggered = true;
+
+            const container = document.getElementById('confettiContainer');
+            const colors = ['#60a5fa', '#bfdbfe', '#f0abfc', '#fbbf24', '#34d399', '#ffffff', '#93c5fd'];
+
+            for (let i = 0; i < 150; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti-piece';
+                confetti.style.left = Math.random() * 100 + '%';
+                confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.animationDelay = Math.random() * 3 + 's';
+                confetti.style.animationDuration = (3 + Math.random() * 3) + 's';
+                confetti.style.width = (8 + Math.random() * 8) + 'px';
+                confetti.style.height = (15 + Math.random() * 15) + 'px';
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '3px';
+                container.appendChild(confetti);
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // LOVE METER
+        // ═══════════════════════════════════════════════════════════════════════
+        function fillLoveMeter() {
+            const meter = document.getElementById('loveMeter');
+            const fill = document.getElementById('meterFill');
+            const percent = document.getElementById('meterPercent');
+            const final = document.getElementById('loveFinal');
+
+            if (meter.dataset.filled === 'true') return;
+            meter.dataset.filled = 'true';
+
+            let current = 0;
+            const interval = setInterval(() => {
+                current++;
+                percent.textContent = current + '%';
+                fill.style.background = `conic-gradient(
+                    rgba(96, 165, 250, ${current / 100}) 0%,
+                    rgba(96, 165, 250, 0.9) ${current * 0.65}%,
+                    transparent ${current * 0.65}%
+                )`;
+
+                if (current >= 100) {
+                    clearInterval(interval);
+                    final.classList.add('show');
+                }
+            }, 25);
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // LUCK BUTTON
+        // ═══════════════════════════════════════════════════════════════════════
+        function sendLuck() {
+            const container = document.getElementById('heartExplosion');
+            const elements = ['💙', '✨', '🍀', '⭐', '💫', '🌟', '💎'];
+            const button = document.querySelector('.luck-button');
+            const rect = button.getBoundingClientRect();
+            const centerX = rect.left + rect.width / 2;
+            const centerY = rect.top + rect.height / 2;
+
+            for (let i = 0; i < 60; i++) {
+                const item = document.createElement('div');
+                item.className = 'explosion-item';
+                item.textContent = elements[Math.floor(Math.random() * elements.length)];
+                item.style.left = centerX + 'px';
+                item.style.top = centerY + 'px';
+                item.style.fontSize = (15 + Math.random() * 30) + 'px';
+
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 150 + Math.random() * 400;
+                item.style.setProperty('--x', Math.cos(angle) * distance + 'px');
+                item.style.setProperty('--y', Math.sin(angle) * distance + 'px');
+                item.style.setProperty('--r', (Math.random() * 1080 - 540) + 'deg');
+
+                container.appendChild(item);
+                setTimeout(() => item.remove(), 1800);
+            }
+
+            setTimeout(() => {
+                document.getElementById('popup').classList.add('active');
+            }, 400);
+        }
+
+        function closePopup() {
+            document.getElementById('popup').classList.remove('active');
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // BOUQUET
+        // ═══════════════════════════════════════════════════════════════════════
+        function giveBouquet() {
+            const container = document.getElementById('heartExplosion');
+            const roses = ['💙', '💐', '🌹', '💎', '✨', '🌸'];
+
+            for (let i = 0; i < 40; i++) {
+                const rose = document.createElement('div');
+                rose.className = 'explosion-item';
+                rose.textContent = roses[Math.floor(Math.random() * roses.length)];
+                rose.style.left = (window.innerWidth / 2) + 'px';
+                rose.style.top = (window.innerHeight / 2) + 'px';
+                rose.style.fontSize = (20 + Math.random() * 25) + 'px';
+
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 100 + Math.random() * 300;
+                rose.style.setProperty('--x', Math.cos(angle) * distance + 'px');
+                rose.style.setProperty('--y', Math.sin(angle) * distance - 100 + 'px');
+                rose.style.setProperty('--r', (Math.random() * 720) + 'deg');
+
+                container.appendChild(rose);
+                setTimeout(() => rose.remove(), 1800);
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // EASTER EGG - Law Scale Click
+        // ═══════════════════════════════════════════════════════════════════════
+        let scaleClicks = 0;
+
+        document.getElementById('lawScale')?.addEventListener('click', () => {
+            scaleClicks++;
+            if (scaleClicks >= 5) {
+                scaleClicks = 0;
+                showLoveEasterEgg();
+            }
+        });
+
+        function showLoveEasterEgg() {
+            const container = document.getElementById('loveExplosion');
+            const words = ['I', 'LOVE', 'YOU 💙'];
+
+            let delay = 0;
+            words.forEach(word => {
+                setTimeout(() => {
+                    const wordDiv = document.createElement('div');
+                    wordDiv.className = 'love-word';
+                    wordDiv.textContent = word;
+                    wordDiv.style.fontSize = word === 'LOVE' ? '6rem' : '5rem';
+                    container.appendChild(wordDiv);
+
+                    setTimeout(() => wordDiv.remove(), 1000);
+                }, delay);
+                delay += 400;
+            });
+
+            // Fireworks effect too!
+            triggerConfetti();
+
+            setTimeout(() => {
+                container.style.display = 'none';
+            }, 2000);
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // SCROLL ANIMATIONS
+        // ═══════════════════════════════════════════════════════════════════════
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // QUOTE OF THE DAY
+        // ═══════════════════════════════════════════════════════════════════════
+        function getTodaysQuote() {
+            const today = new Date();
+            const dayOfYear = Math.floor((today - new Date(today.getFullYear(), 0, 0)) / 86400000);
+            return quotes[dayOfYear % quotes.length];
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // FETCH LOVE LETTER
+        // ═══════════════════════════════════════════════════════════════════════
+        async function fetchLoveLetter() {
+            try {
+                const response = await fetch('/api/love-message');
+                const data = await response.json();
+                const content = document.getElementById('letterContent');
+
+                // Typewriter effect
+                let index = 0;
+                const text = data.message;
+                content.innerHTML = '';
+
+                function typeWriter() {
+                    if (index < text.length) {
+                        // Handle line breaks
+                        if (text.substring(index, index + 4) === '<br>') {
+                            content.innerHTML += '<br>';
+                            index += 4;
+                        } else {
+                            content.innerHTML += text.charAt(index);
+                            index++;
+                        }
+                        setTimeout(typeWriter, 30);
+                    }
+                }
+
+                typeWriter();
+            } catch (error) {
+                document.getElementById('letterContent').innerHTML = '<p>Loading your letter...</p>';
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // AUDIO (Simple Web Audio)
+        // ═══════════════════════════════════════════════════════════════════════
+        let audioContext = null;
+        let isPlaying = false;
+        let melodyInterval = null;
+
+        const melody = [
+            { note: 'C4', duration: 0.5 },
+            { note: 'E4', duration: 0.5 },
+            { note: 'G4', duration: 0.5 },
+            { note: 'C5', duration: 0.75 },
+            { note: 'B4', duration: 0.25 },
+            { note: 'G4', duration: 0.5 },
+            { note: 'E4', duration: 0.5 },
+            { note: 'D4', duration: 0.5 },
+            { note: 'C4', duration: 1 }
+        ];
+
+        const noteFrequencies = {
+            'C4': 261.63, 'D4': 293.66, 'E4': 329.63, 'F4': 349.23, 'G4': 392.00,
+            'A4': 440.00, 'B4': 493.88, 'C5': 523.25, 'D5': 587.33, 'E5': 659.25
+        };
+
+        function playNote(frequency, duration) {
+            if (!audioContext) audioContext = new (window.AudioContext || window.webkitAudioContext)();
+
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+
+            oscillator.type = 'sine';
+            oscillator.frequency.value = frequency;
+
+            gainNode.gain.setValueAtTime(0.15, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.001, audioContext.currentTime + duration);
+
+            oscillator.start();
+            oscillator.stop(audioContext.currentTime + duration);
+        }
+
+        function toggleMusic() {
+            const btn = document.getElementById('musicToggle');
+
+            if (!isPlaying) {
+                // Start soft ambient melody
+                let noteIndex = 0;
+                const playNextNote = () => {
+                    if (!isPlaying) return;
+
+                    const note = melody[noteIndex];
+                    playNote(noteFrequencies[note.note], note.duration * 0.9);
+                    noteIndex = (noteIndex + 1) % melody.length;
+                };
+
+                playNextNote();
+                melodyInterval = setInterval(() => {
+                    if (isPlaying) playNextNote();
+                }, 600);
+
+                isPlaying = true;
+                btn.textContent = '🎵';
+                btn.classList.add('playing');
+            } else {
+                clearInterval(melodyInterval);
+                isPlaying = false;
+                btn.textContent = '🔇';
+                btn.classList.remove('playing');
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // FIREFLIES (Surprise Page)
+        // ═══════════════════════════════════════════════════════════════════════
+        function createFireflies() {
+            const container = document.getElementById('fireflyContainer');
+            if (!container) return;
+
+            for (let i = 0; i < 15; i++) {
+                const firefly = document.createElement('div');
+                firefly.className = 'firefly';
+                firefly.style.left = (10 + Math.random() * 80) + '%';
+                firefly.style.top = (10 + Math.random() * 80) + '%';
+                firefly.style.animationDelay = Math.random() * 8 + 's';
+                firefly.style.animationDuration = (6 + Math.random() * 6) + 's';
+                container.appendChild(firefly);
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════════════════════
+        // INITIALIZATION
+        // ═══════════════════════════════════════════════════════════════════════
+        document.addEventListener('DOMContentLoaded', () => {
+            // Create effects
+            createStars();
+            createParticles();
+            createFooterHearts();
+            initScrollAnimations();
+            createFireflies();
+
+            // Set quote
+            document.getElementById('dailyQuote').textContent = getTodaysQuote();
+
+            // Fetch love letter
+            fetchLoveLetter();
+
+            // Start countdown
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // Hide preloader
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+            }, 1500);
+        });
+
+        // Close popup on overlay click
+        document.getElementById('popup').addEventListener('click', (e) => {
+            if (e.target === document.getElementById('popup')) {
+                closePopup();
+            }
+        });
+
+        // Keyboard to close
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closePopup();
+        });
+    </script>
+</body>
+</html>
